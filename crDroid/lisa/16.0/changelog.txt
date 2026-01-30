@@ -1,0 +1,11 @@
+Highlights & Device Specific Changes:
+Build type: Monthly
+Device: Xiaomi 11 Lite 5G NE (lisa)
+Device maintainer: deadlylxrd
+
+==================================
+30th January, 2026
+
+* Initial build
+
+==================================

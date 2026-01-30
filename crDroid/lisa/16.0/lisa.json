@@ -1,0 +1,28 @@
+{
+    "response": [
+        {
+            "maintainer": "deadlylxrd",
+            "oem": "Xiaomi",
+            "device": "11 Lite 5G NE",
+            "filename": "crDroidAndroid-16.0-20260130-lisa-v12.6.zip",
+            "download": "https://sourceforge.net/projects/crdroid/files/lisa/12.x/crDroidAndroid-16.0-20260130-lisa-v12.6.zip/download",
+            "timestamp": 1769809229,
+            "md5": "2e60b7941ad22d64e793d0c8cae7dd2a",
+            "sha256": "dcb169b77c11d9d1e24c95288174c3ef62b4247ae22e790b7395653e92d881c5",
+            "size": 1661453800,
+            "version": "12.6",
+            "buildtype": "Monthly",
+            "forum": "",
+            "gapps": "https://nikgapps.com/crdroid-official",
+            "firmware": "",
+            "modem": "",
+            "bootloader": "",
+            "recovery": "",
+            "paypal": "",
+            "telegram": "https://t.me/pluxuryworldstar",
+            "dt": "https://github.com/GirlsAreCrying/android_device_xiaomi_lisa",
+            "common-dt": "https://github.com/GirlsAreCrying/android_device_xiaomi_sm8350-common",
+            "kernel": "https://github.com/GirlsAreCrying/android_kernel_xiaomi_sm8350"
+        }
+    ]
+}
